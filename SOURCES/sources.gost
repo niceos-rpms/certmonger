@@ -1,0 +1,4 @@
+71922f2480e732a65f4493402ba731dc1910bd31da647a7c2fa9a3b333ea8bea  0003-ipvsadm-use-CFLAGS-and-LDFLAGS-environment-variables.patch
+eb65d292c5c45c5a9c9eda1b277d73656f68d5b468b11c62cfa69fe1b52223f8  certmonger-0.79.20.tar.gz
+71db3e60ff2ad5be617e3ae57770aca3d7fa232267ce2e41ff6888ed8667a426  ipvsadm-config
+65c5374930a8503a145f0ac61aef9dde168e3502e4da6cb1babb6b7d202feca1  ipvsadm.service

@@ -1,0 +1,166 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:certmonger:certmonger:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "dbus-devel",
+      "dbus-x11",
+      "diffutils",
+      "dos2unix",
+      "expect",
+      "gcc",
+      "gettext-devel",
+      "jansson-devel",
+      "krb5-devel",
+      "libcurl-devel",
+      "libidn2-devel",
+      "libtalloc-devel",
+      "libtevent-devel",
+      "libuuid-devel",
+      "libxml2-devel",
+      "make",
+      "nspr-devel",
+      "nss",
+      "nss-devel",
+      "nss-tools",
+      "openldap-devel",
+      "openssl",
+      "openssl-devel",
+      "popt-devel",
+      "python3-dbus",
+      "systemd-rpm-macros",
+      "which"
+    ],
+    "Conflicts": [
+      "libtevent < 0.9.13"
+    ],
+    "Requires": [
+      "dbus",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/certmonger@0.79.20-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "67db807d5ecf9832c02270972c7b6291f5bb17366f8b5fafb8078b42924b4957",
+  "metadata_format": 2,
+  "package_dir": "certmonger",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/certmonger.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "certmonger-0.79.20.tar.gz",
+        "gost12": "eb65d292c5c45c5a9c9eda1b277d73656f68d5b468b11c62cfa69fe1b52223f8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "certmonger-0.79.20.tar.gz",
+        "remote_url": "https://pagure.io/certmonger/archive/0.79.20/certmonger-0.79.20.tar.gz",
+        "sha256": "23645a5c1b284d73df448dbb97366c1b6e639223fc9465e7834fa5c5fef3f01e",
+        "size": 962445,
+        "token": "https://pagure.io/certmonger/archive/0.79.20/certmonger-0.79.20.tar.gz",
+        "wanted": "certmonger-0.79.20.tar.gz"
+      },
+      {
+        "dst_name": "ipvsadm.service",
+        "gost12": "65c5374930a8503a145f0ac61aef9dde168e3502e4da6cb1babb6b7d202feca1",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "ipvsadm.service",
+        "remote_url": "https://src.fedoraproject.org/rpms/certmonger/raw/rawhide/f/ipvsadm.service",
+        "sha256": "1152baee25c4172d6ae18095602852973b8b70f2290c0bafb0bac402bca730ad",
+        "size": 352,
+        "token": "https://src.fedoraproject.org/rpms/certmonger/raw/rawhide/f/ipvsadm.service",
+        "wanted": "ipvsadm.service"
+      },
+      {
+        "dst_name": "ipvsadm-config",
+        "gost12": "71db3e60ff2ad5be617e3ae57770aca3d7fa232267ce2e41ff6888ed8667a426",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "ipvsadm-config",
+        "remote_url": "https://src.fedoraproject.org/rpms/certmonger/raw/rawhide/f/ipvsadm-config",
+        "sha256": "5ea684ca9a1058223444138bc125abaffdff7d514fd3e7d13aad3d4dd22165d7",
+        "size": 774,
+        "token": "https://src.fedoraproject.org/rpms/certmonger/raw/rawhide/f/ipvsadm-config",
+        "wanted": "ipvsadm-config"
+      },
+      {
+        "dst_name": "0003-ipvsadm-use-CFLAGS-and-LDFLAGS-environment-variables.patch",
+        "gost12": "71922f2480e732a65f4493402ba731dc1910bd31da647a7c2fa9a3b333ea8bea",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "0003-ipvsadm-use-CFLAGS-and-LDFLAGS-environment-variables.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/certmonger/raw/rawhide/f/0003-ipvsadm-use-CFLAGS-and-LDFLAGS-environment-variables.patch",
+        "sha256": "3016d22a0b5d8e735676ea2ab8c9d718fe6254e22fca5cec0a753fe57f34c4f9",
+        "size": 1492,
+        "token": "https://src.fedoraproject.org/rpms/certmonger/raw/rawhide/f/0003-ipvsadm-use-CFLAGS-and-LDFLAGS-environment-variables.patch",
+        "wanted": "0003-ipvsadm-use-CFLAGS-and-LDFLAGS-environment-variables.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 3,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.79.20-1",
+    "gost12": "2dcf25e72a0965b4c89edf5c32862e27e938cf36ed92366f17d5b11295d85093",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "certmonger",
+    "preprocessed_sha256": "a0b9759638cf0c712988e9eed7782c3491b70d672f48d3093bde9f678dc48eba",
+    "release": "1",
+    "sha256": "225e5dd6812131f5de8e64016227dc00b5c89577047898b48b1533415607017a",
+    "summary": "Tool for automatic certificate enrollment and renewal",
+    "url": "http://pagure.io/certmonger/",
+    "version": "0.79.20"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "pagure.io",
+      "src.fedoraproject.org"
+    ]
+  }
+}

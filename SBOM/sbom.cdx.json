@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://pagure.io/certmonger/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "certmonger",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "certmonger"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.79.20-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "225e5dd6812131f5de8e64016227dc00b5c89577047898b48b1533415607017a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "67db807d5ecf9832c02270972c7b6291f5bb17366f8b5fafb8078b42924b4957"
+        }
+      ],
+      "purl": "pkg:rpm/certmonger@0.79.20-1",
+      "type": "library",
+      "version": "0.79.20-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "23645a5c1b284d73df448dbb97366c1b6e639223fc9465e7834fa5c5fef3f01e"
+        }
+      ],
+      "name": "certmonger-0.79.20.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://pagure.io/certmonger/archive/0.79.20/certmonger-0.79.20.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "certmonger-0.79.20.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1152baee25c4172d6ae18095602852973b8b70f2290c0bafb0bac402bca730ad"
+        }
+      ],
+      "name": "ipvsadm.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/certmonger/raw/rawhide/f/ipvsadm.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "ipvsadm.service"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5ea684ca9a1058223444138bc125abaffdff7d514fd3e7d13aad3d4dd22165d7"
+        }
+      ],
+      "name": "ipvsadm-config",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/certmonger/raw/rawhide/f/ipvsadm-config"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "ipvsadm-config"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3016d22a0b5d8e735676ea2ab8c9d718fe6254e22fca5cec0a753fe57f34c4f9"
+        }
+      ],
+      "name": "0003-ipvsadm-use-CFLAGS-and-LDFLAGS-environment-variables.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/certmonger/raw/rawhide/f/0003-ipvsadm-use-CFLAGS-and-LDFLAGS-environment-variables.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0003-ipvsadm-use-CFLAGS-and-LDFLAGS-environment-variables.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://pagure.io/certmonger/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "certmonger",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "certmonger"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.79.20-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "225e5dd6812131f5de8e64016227dc00b5c89577047898b48b1533415607017a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "67db807d5ecf9832c02270972c7b6291f5bb17366f8b5fafb8078b42924b4957"
+        }
+      ],
+      "purl": "pkg:rpm/certmonger@0.79.20-1",
+      "type": "library",
+      "version": "0.79.20-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

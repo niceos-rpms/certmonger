@@ -1,0 +1,66 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "certmonger",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.79.20-1",
+        "old": "0.79.20-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "certmonger",
+        "old": "certmonger"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.79.20",
+        "old": "0.79.20"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 4,
+      "old_total": 4,
+      "removed": [],
+      "unchanged": [
+        "0003-ipvsadm-use-CFLAGS-and-LDFLAGS-environment-variables.patch",
+        "certmonger-0.79.20.tar.gz",
+        "ipvsadm-config",
+        "ipvsadm.service"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "225e5dd6812131f5de8e64016227dc00b5c89577047898b48b1533415607017a",
+      "exists_in_core": true,
+      "new_sha256": "225e5dd6812131f5de8e64016227dc00b5c89577047898b48b1533415607017a",
+      "old_lock_sha256": "225e5dd6812131f5de8e64016227dc00b5c89577047898b48b1533415607017a"
+    },
+    "spec_file": "certmonger.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "certmonger",
+  "run_id": "20260427T175349Z"
+}
